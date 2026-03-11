@@ -1,0 +1,56 @@
+/*remove margens padrão do navegador*/
+@import url('https//:fonts.googleapis.comcss2?family=poppinss:wgth@300;400;500;700;800&display=swap');
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Horaison des Amours',sans-serif;
+}
+
+    /*fundo agora com um tom de marrom claro para aparecer app de padaria*/
+
+    body{
+        display:flex;
+        justify-content:center;
+        aling-items:center;
+        min-height:100vh;
+        background:rgb(240, 242, 243)
+    }
+    container {
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-wrap:wrap;
+        max-width:1200px;
+    }
+    
+   .container .card{
+    position:relative;
+    width:320px;
+    height:440px;
+    /*Sombras ajustadas para um brilho sutil azulado*/
+    box shadow:inset:5px 5px 5px rbga(0, 0, 0, 0, 4),inset -5ppx -5px 15px rbga(255, 255, 255, 0.5),5px 5px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    margin:30px;
+   }
+   .container .card .box{
+    position:absolute;
+    top:20px;
+    left:20px;
+    right:20px;
+    bottom:20px;
+    background:rgb(91, 185, 244);/*fundo interno um pouco mais claro que o body*/
+    border: 1px solid#010101;
+    border-radius:15px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+   }
+
+   .container .card:hover .box{
+    transform:translateY(-50px);
+    background: #07096e;
+    box-shadow:0 15px 35px rgba(rgb(255, 0, 0), rgb(4, 115, 4), rgb(0, 0, 255), alpha);
+   }
+   
